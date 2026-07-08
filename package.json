@@ -1,0 +1,15 @@
+{
+  "name": "human-design-api",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Human Design API. Full bodygraph from a birth moment: type, strategy, inner authority, profile, definition, centers, channels, gates.",
+  "license": "MIT",
+  "dependencies": {
+    "@roxyapi/sdk": "^1.2.45"
+  },
+  "scripts": {
+    "ts": "bun example.ts",
+    "js": "node example.js"
+  }
+}
