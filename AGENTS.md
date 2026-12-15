@@ -6,7 +6,7 @@ This repo teaches AI coding agents (Cursor, Claude Code, Aider, Codex, Windsurf,
 - Method: `POST`
 - URL: `https://roxyapi.com/api/v2/human-design/bodygraph`
 - Auth: `X-API-Key` header
-- Domain: `human-design` (one of 14+ in the RoxyAPI catalog)
+- Domain: `human-design` (one of 18+ in the RoxyAPI catalog)
 - Operation ID: `generateBodygraph` matches the SDK method name in camelCase
 - MCP tool: `post_human_design_bodygraph` on `https://roxyapi.com/mcp/human-design`
 
